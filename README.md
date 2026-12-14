@@ -2,7 +2,7 @@
 <p align="center"> ${\textsf{\color{#965A75}extremely socially anxious, iwcuf at all times. c+h enc always}}$
 <p align="center"> ${\textsf{\color{#626748}19, they/xe trans man, mostly nonsharing yume (doubles either iwVEc or dni at all).}}$
 <p align="center"> ${\textsf{\color{#965A75}dni: pro/darkshippers and incest likers can die and go to hell. T.R.A.S.H, pro-life, pro-ai, zionists or zionist likers.}}$
-<p align="center"> ${\textsf{\color{#626748}i love medhammer and ghostsoap}}$
+<p align="center"> ${\textsf{\color{#626748}my frqs are open but i never send them first unless asked}}$
   
 <p align="center"> <img width="2000" height="1100" alt="image" src="https://github.com/user-attachments/assets/a3f413b3-5b3c-4837-9eeb-d27e2ae8a777" />
 
